@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p /Users/justasstulpinas/boh/types /Users/justasstulpinas/boh/lib/supabase /Users/justasstulpinas/boh/hooks /Users/justasstulpinas/boh/app/login /Users/justasstulpinas/boh/app/'\\(admin\\)'/dashboard /Users/justasstulpinas/boh/app/'\\(admin\\)'/suppliers /Users/justasstulpinas/boh/app/'\\(admin\\)'/products /Users/justasstulpinas/boh/app/'\\(admin\\)'/orders /Users/justasstulpinas/boh/app/kitchen/\\\\[token\\\\] /Users/justasstulpinas/boh/app/api/auth/callback /Users/justasstulpinas/boh/components/admin /Users/justasstulpinas/boh/components/kitchen)",
+      "Bash(mkdir -p /Users/justasstulpinas/.claude/projects/-Users-justasstulpinas-boh/memory)",
+      "Bash(npx tsc *)",
+      "Skill(update-config)",
+      "Skill(update-config:*)",
+      "Bash(cat ~/.claude/settings.json 2>/dev/null || echo \"FILE_NOT_FOUND\")",
+      "Read(//Users/justasstulpinas/.claude/**)",
+      "Bash(claude mcp *)",
+      "mcp__supabase__list_tables",
+      "mcp__supabase__apply_migration",
+      "Bash(git remote *)",
+      "Bash(git branch *)",
+      "Bash(git add *)"
+    ],
+    "additionalDirectories": [
+      "/Users/justasstulpinas/boh/app/kitchen",
+      "/Users/justasstulpinas/.claude/projects/-Users-justasstulpinas-boh/memory"
+    ]
+  },
+  "enabledMcpjsonServers": [
+    "supabase"
+  ]
+}
